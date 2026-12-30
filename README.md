@@ -19,7 +19,7 @@ ssh-keygen -t ed25519 -f ~/.ssh/raspi4-kiosk -C "for-raspberry-pi4-kiosk"
 
 ### Raspberry Pi Imagerで行うこと
 
-Raspberry Pi OSのRelease date:15 Sep 2026
+Raspberry Pi OSのRelease date:24 Dec 2026
 
 ### インストール手順
 Raspberry Pi Imager をダウンロードして起動します。
@@ -79,6 +79,7 @@ wifiに繋げる(LANでもよし)
 
 ```
 sudo apt update && sudo apt upgrade -y
+sudo apt install chromium
 sudo apt install -y unclutter
 sudo raspi-config nonint do_change_locale ja_JP.UTF-8
 sudo raspi-config nonint do_boot_behaviour B4
