@@ -113,10 +113,11 @@ Overlayfsを有効にすることで、インストールメディアを読み�
 
 書き込みによって寿命を縮めるSDカードがメディアの場合、この設定によって寿命を延ばすことができる。
 
-設定方法は、
-1. raspi-config
-2. Performance options
-3. Overlay file system
-4. Enableに設定する
-
+設定方法は、以下のコマンドを入力(SSH推奨)
+```
+sudo raspi-config
+```
+その後表示されるメニューで
+ Performance options -> P2 Overlay file system -> Yes
+ 
 その後、再起動で設定が適用される
